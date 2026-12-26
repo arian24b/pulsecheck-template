@@ -16,10 +16,10 @@ jobs:
       # add every secret that pulsecheck.yml uses as ${NAME}
       TG_TOKEN: ${{ secrets.TG_TOKEN }}
       TG_CHAT: ${{ secrets.TG_CHAT }}
-      PULSECHECK: pulsecheckcli>=0.1,<1
+      PULSECHECK: pulsecheckcli>=0.2.1,<1
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v7
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Restore state
         uses: actions/cache/restore@v6
         with:
